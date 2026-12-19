@@ -1,0 +1,75 @@
+#EXTM3U
+#EXTINF:-1 radio="true" group-title="Concórdia - SC",Massa FM Concórdia 101.7
+https://ssl1.transmissaodigital.com:20006/stream
+#EXTINF:-1 radio="true" group-title="Concórdia - SC",Rádio 96 FM Concórdia 96.3
+http://cast2.youngtech.radio.br:8130/radio
+#EXTINF:-1 radio="true" group-title="Concórdia - SC",Atual FM Concórdia 103.5
+https://radio02.logicahost.com.br/8038/stream
+#EXTINF:-1 radio="true" group-title="Concórdia - SC",Rádio Rural Concórdia 93.7
+https://stream.loopert.com/stream/177
+#EXTINF:-1 radio="true" group-title="Concórdia - SC",Comunidade FM Concórdia 104.9
+https://stream02.ouveai.com.br:7002/stream
+#EXTINF:-1 radio="true" group-title="Concórdia - SC",UnC FM Concórdia 106.3
+https://web.uncfm.com.br/uncfm
+#EXTINF:-1 radio="true" group-title="Notícias e esportes",Jovem Pan News
+https://stream.zeno.fm/vlcraijc6yiuv
+#EXTINF:-1 radio="true" group-title="Notícias e esportes",CBN São Paulo
+https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
+#EXTINF:-1 radio="true" group-title="Notícias e esportes" tvg-logo="https://img.radios.com.br/radio/lg/radio24477_1579261235.jpg",BandNews FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.m3u8
+#EXTINF:-1 radio="true" group-title="Notícias e esportes",Rádio Bandeirantes
+https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.m3u8
+#EXTINF:-1 radio="true" group-title="Notícias e esportes" tvg-logo="https://img.radios.com.br/radio/lg/radio13176_1628168105.png",Rádio Gaúcha
+https://liverdgaupoa.rbsdirect.com.br/primary/gaucha_rbs.sdp/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Notícias e esportes" tvg-logo="https://img.radios.com.br/radio/lg/radio14_1646746883.jpeg",Itatiaia
+https://8903.brasilstream.com.br/stream
+#EXTINF:-1 radio="true" group-title="Notícias e esportes",Super Rádio Tupi
+https://8923.brasilstream.com.br/stream
+#EXTINF:-1 radio="true" group-title="Notícias e esportes" tvg-logo="https://pt.wikipedia.org/wiki/CBN_Floripa#/media/Ficheiro:CBN_Floripa.png",CBN Floripa
+https://26673.live.streamtheworld.com/CBN_FLOAAC.aac
+#EXTINF:-1 radio="true" group-title="Notícias e esportes",Rádio Grenal
+https://grenal.audiostream.com.br:20000/aac
+#EXTINF:-1 radio="true" group-title="Notícias e esportes",Rádio Guaíba
+https://radio.saopaulo01.com.br:10827/stream
+#EXTINF:-1 radio="true" group-title="Música e entretenimento",Mix FM São Paulo 106.3
+https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac?dist=RadiosNet
+#EXTINF:-1 radio="true" group-title="Música e entretenimento" tvg-logo="https://jpimg.com.br/uploads/2024/02/avatar-florianopolis-rgb-500x500.png",Jovem Pan FM Florianópolis
+https://live.paineldj.com.br/proxy/jfloripa?mp=/stream
+#EXTINF:-1 radio="true" group-title="Música e entretenimento" tvg-logo="https://www.antena1.com.br/apple-touch-icon.png",Antena 1 São Paulo
+http://antena1.newradio.it/stream
+#EXTINF:-1 radio="true" group-title="Música e entretenimento" tvg-logo="https://radioglobo.globo.com/estaticos/img/favicons/apple-touch-icon.png",Rádio Globo RJ
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_GLOBO_RJAAC.aac?dist=site
+#EXTINF:-1 radio="true" group-title="Música e entretenimento" tvg-logo="https://img.radios.com.br/radio/lg/radio10358_1526480428.jpg",Band FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC.aac
+#EXTINF:-1 radio="true" group-title="Música e entretenimento",Alpha FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALPHAFM_ADP.aac
+#EXTINF:-1 radio="true" group-title="Música e entretenimento",89 FM A Rádio Rock
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_89FM_ADP.aac
+#EXTINF:-1 radio="true" group-title="Música e entretenimento" tvg-logo="https://kissfm.com.br/wp-content/uploads/2024/05/KISSFMSP.svg",Kiss FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KISSFM_ADP.aac
+#EXTINF:-1 radio="true" group-title="Música e entretenimento" tvg-logo="https://metropolitanafm.com.br/wp-content/themes/metro/assets/imgs/favicon/favicon-96x96-2.png",Metropolitana FM
+https://ice.fabricahost.com.br/metropolitana985sp
+#EXTINF:-1 radio="true" group-title="Música e entretenimento",Nova Brasil FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SPAAC.aac
+#EXTINF:-1 radio="true" group-title="Música e entretenimento" tvg-logo="https://ar.radiodisney.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FLogoPlayer.94eccc39.jpg&w=320&q=75",Rádio Disney
+https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_BRA_SP_ADP.aac
+#EXTINF:-1 radio="true" group-title="Música e entretenimento",Rádio Cidade RJ
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOCIDADEAAC.aac
+#EXTINF:-1 radio="true" group-title="Música e entretenimento" tvg-logo="https://assets.estadao.com.br/eldorado/logos/favicon_3.ico",Rádio Eldorado
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ELDORADOAAC.aac
+#EXTINF:-1 radio="true" group-title="Música e entretenimento",Clube FM Brasília
+https://8157.brasilstream.com.br/stream
+#EXTINF:-1 radio="true" group-title="Música e entretenimento" tvg-logo="https://novaparadiso.com/assets/img/logo_horizontal_colorida.png?v=1746670052262",Nova Paradiso FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_RIOAAC.aac
+#EXTINF:-1 radio="true" group-title="Música e entretenimento" tvg-logo="https://yt3.googleusercontent.com/9M9Ulf03D2Ms6haBGOclxqov778KbJdPgh7HlLjMrJOlvaQ4wf_3kqFb6armS5M1kn4ZvLdJmeE=s900-c-k-c0x00ffffff-no-rj",Rádio Nacional Brasília FM
+https://radionacionalfm-stream.ebc.com.br/ebc/radionacionalfm/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Música e entretenimento" tvg-logo="https://yt3.googleusercontent.com/9M9Ulf03D2Ms6haBGOclxqov778KbJdPgh7HlLjMrJOlvaQ4wf_3kqFb6armS5M1kn4ZvLdJmeE=s900-c-k-c0x00ffffff-no-rj",Rádio Nacional Amazônia
+https://radionacionalamazonia-stream.ebc.com.br/ebc/radionacionalamazonia/playlist.m3u8
+#EXTINF:-1 radio="true" group-title="Música e entretenimento",Nativa FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.m3u8
+#EXTINF:-1 radio="true" group-title="Religiosas" tvg-logo="https://www.a12.com/source/icon/3/favicon.ico",Rádio Aparecida
+https://aparecida.jmvstream.com/stream
+#EXTINF:-1 radio="true" group-title="Religiosas",Canção Nova
+https://cloud1.cdnseguro.com:20038/stream
+#EXTINF:-1 radio="true" group-title="Religiosas" tvg-logo="https://melodia.com.br/favicon.ico",Melodia FM
+https://server01.ouvir.radio.br:8033/stream
